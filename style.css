@@ -1,0 +1,307 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    /* background-color: #f5f5f5; */
+}
+.font{
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+}
+header{
+    background-color: #FFF8F3;
+    padding-top: 50px ;
+    background-image: url(images/developer.png),url(images/header_bg.png);
+    background-position: 38px 23px,bottom right;/* top left thing replaced */
+    background-repeat: no-repeat;
+}
+header nav{
+    width: 71%;
+    max-width: 1140px;
+    margin: 0px auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header nav h2{
+    font-size: 45px;
+    font-weight: 900;
+}
+header h2 span{
+    color: #FD6E0A;
+}
+header ul{
+    display: flex;
+    align-items: center;
+    gap: 51px;
+    
+}
+header nav ul li{
+    font-size: 20px;
+    /* padding: 18px 0px 20px 0px; */
+    list-style: none;
+
+}
+header a{
+    text-decoration: none;
+    color: #474747;
+}
+header .btn{
+    padding: 18px 35px;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: #FD6E0A;
+    width: 150px;
+    height: 65px;
+    border: none;
+    border-radius: 5px;
+}
+.btn i{
+    margin: 0px 10px 0px 0px;
+}
+header .btn a{
+    color: white;
+}
+#banner{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 auto;
+    width: 83%;
+    max-width: 1332px;
+    margin:46px 38px 0px 230px;
+}
+#banner .banner-content{
+    max-width: 585px;
+}
+#banner h2{
+    font-size: 45px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+#banner h1{
+    font-size: 85px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+#banner p{
+    font-size: 18px;
+    line-height: 30px;
+    margin-bottom: 30px;
+    color: #757575;
+}
+#banner .btn{
+    height: 64px;
+    width: 200px;
+    color: white;
+    padding: 18px 17px;
+    cursor: pointer;
+}
+#banner .banner-image{
+    max-width: 584px;
+}/* banner part end here */
+.aS{
+    margin-bottom: 130px;
+    
+}
+.aboutSection{
+    margin: 0 auto;
+    width: 71%;
+    max-width: 1140px;
+    background-color: #FFF8F3;
+    padding: 131px 156px;
+    margin-top: 130px;
+    text-align: center;
+    border-radius: 10px;
+}
+.about{
+    max-width: 827px;
+}
+.about h2{
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+.about p{
+    font-size: 18px;
+    line-height: 30px;
+    color:#757575;
+    margin-bottom: 30px;
+}
+.about-content{
+    display: flex;
+    justify-content: space-around;
+    line-height: 30px;
+    font-size: 20px;
+ }/*content section ends here */
+ .WhatIdo{
+    text-align: center;
+ }
+ .WhatIdo h2{
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 30px;
+ }
+ .WhatIdo p{
+    line-height: 30px;
+    font-size: 18px;
+    color: #757575;
+    margin-bottom: 50px;
+ }
+ .cardOfWhat{
+    gap: 24px;
+    justify-content: space-around;
+    display: flex;
+    padding:0px 230px 0px 230px;
+    margin-bottom:130px;
+ }
+ .cardSkill{
+    width: 267px;
+    height: 377px;
+    background-color: #FFFFFF;
+    border: none;
+    border-radius: 5px;
+    box-shadow: 0px 6px 50px #0000002c;
+ }
+ .cardSkill img{
+    margin: 30px 193px 30px 30px;
+ }
+ .cardSkillContent{
+    margin: 0px 33px 30px 30px;
+ }
+ .cardSkillContent h4{
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 20px;
+ }
+ .cardSkillContent p{
+    line-height: 28px;
+    font-size: 16px;
+    color: #757575;
+ }
+ .resume{
+    margin: 0px 277px 123px 230px;/* magin bottom */
+ }
+ .refirst{
+    margin-bottom: 113px;
+    text-align: center;
+    font-size: 35px;
+    font-weight: bold;
+ }
+ .actsec{
+    display: flex;
+    gap:71px;
+    margin-bottom: 50px;
+ }
+ .divfi h3{
+    margin-bottom: 30px;
+    color: #474747;
+    font-size: 30px;
+    font-weight: bold;
+ }
+ .divfi h4{
+    font-weight: bold;
+    font-size: 25px;
+    color: #474747;
+    margin-bottom: 10px;
+    
+ }
+ .divfi h5{
+    font-weight: 600;
+    font-size: 20px;
+    color: #757575;
+    margin-bottom: 20px;
+ }
+ .divfi p{
+    font-size: 16px;
+    line-height: 28px;
+    color: #757575;
+    max-width: 511px;
+ }
+ .divfiCard{
+    width: 511px;
+    height: 175px;
+ }
+ hr{
+    margin: 30px 0px 30px 0px;
+ }
+.resumeBtn{
+    width: 200px;
+    height: 64px;
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    padding: 18px 17px 18px 43px;
+    background-color: #FD6E0A;
+    color: white;
+    margin: 0 auto;
+}
+footer{
+    height: 780px;
+    background-color: #FFF8F3;
+    overflow: auto;/*  don't get it but works */
+}
+.divf{
+    margin: 120px 230px 140px 230px;
+    display: flex;
+    gap: 117px;
+}
+.divConnect{
+    max-width: 562px;
+}
+.divConnect h2{
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+.divConnect p{
+    font-size: 16px;
+    line-height: 28px;
+    color: #474747;
+    margin-bottom: 30px;
+}
+.divConnect img{
+    margin-right: 24px;
+}
+.divMessage h2{
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 28px;
+}
+form input[type="text"]{
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    line-height: 28px;
+    width: 461px;
+    margin-bottom: 24px;
+
+}
+.firstm input[type="text"]{
+    height: 64px;
+    padding: 18px 349px 18px 30px;
+    
+}
+.secondm input[type="text"]{
+    height: 64px;
+    padding: 18px 350px 18px 30px;
+}
+.thirdm input[type="text"]{
+    height: 180px;
+    padding: 18px 365px 134px 30px;
+    
+}
+.endbtn{
+    padding: 18px 39px;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    background-color: #FD6E0A;
+    width: 150px;
+    height: 64px;
+    border: none;
+    border-radius: 5px;
+}
